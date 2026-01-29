@@ -5,7 +5,7 @@ material track{
         {
             texture_unit
             {
-                texture <image_name>
+                texture /home/fizzer/enph353_ws/src/enph353_ros_lab/media/materials/textures/monza.png
             }
         }   
     }
